@@ -13,33 +13,48 @@ vertical shorts for brands and public campaigns · long-form narrated documentar
 ## Featured works
 
 ### The Last Panel — 《마지막 한 칸》 (La Dernière Case)
+
 2:17 narrative short film · Korean dialogue · 1080p
+
 **Official Selection, Artefact AI Film Festival 2026 (France)**
+
 ▶ https://youtu.be/bR3BS9XKWCw
 
 ### SCROLL: OVERRIDE
+
 2:31 sci-fi thriller short · 99 shots cut on twos in a stop-motion comic look · English narration ·
 original 140 BPM synthwave score
+
 Entry, Flick AI Film Festival
+
 ▶ https://youtu.be/wD9Wnr1CwW8
 
 ### TIC-TAC-BOOM | AMARA × MONA
+
 2:57 music video · original 150 BPM song with 808 drops · 128-cut heist-action edit built from 44
 unique plates (no repeated plate, no lip-sync shots) using the official NEXMUSE characters AMARA
 and MONA · additional action plates generated with Grok Imagine
+
 Entry `NEX-2027-000090`, NEXMUSE AI Music Video Contest 2027 · Chroma Awards Season 2
+
 ▶ https://youtu.be/kuXA02xHzAw
 
 ### Misterio crujiente
+
 2:52 music video · original song and visuals
+
 Chroma Awards Season 2
+
 ▶ https://youtu.be/mtjkMYUJo1c
 
 ### Vertical shorts
+
 - **The Answer Vending Machine — 《정답 자판기》** · 18 s · 1080×1920 · original 118 BPM score ·
-  a product-story short made for a study-guide brand campaign → https://youtube.com/shorts/fQHXSBiGIG0
+  a product-story short made for a study-guide brand campaign<br>
+  https://youtube.com/shorts/fQHXSBiGIG0
 - **Pharaoh in Bed — 《이불 속 파라오: 출근 19분 전》** · 30 s CM song · 132 BPM re-arrangement over
-  an official AR vocal → https://youtube.com/shorts/fNm3YQrlDjc
+  an official AR vocal<br>
+  https://youtube.com/shorts/fNm3YQrlDjc
 
 Full catalogue: [youtube.com/@kwonbeom1](https://www.youtube.com/@kwonbeom1) — 74 uploads including
 a 10-episode, 3-hour narrated sleep-documentary series (*Sleep Odyssey*).
